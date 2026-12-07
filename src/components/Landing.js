@@ -9,8 +9,8 @@ import PhotoDeck from './ui/PhotoDeck';
 
 // Full photos at their own proportions — nothing is cropped.
 const photos = [
-    { src: SalemTurmeric, w: 801, h: 534, alt: 'Dried Salem turmeric fingers', name: 'Salem Turmeric', from: 'Tamil Nadu' },
-    { src: GunturChilli, w: 801, h: 534, alt: 'Dried Guntur red chillies', name: 'Guntur Chilli', from: 'Andhra Pradesh' },
+    { src: SalemTurmeric, w: 801, h: 534, alt: 'Dried turmeric fingers', name: 'Turmeric' },
+    { src: GunturChilli, w: 801, h: 534, alt: 'Dried red chillies', name: 'Red Chillies' },
     { src: Cardamom, w: 801, h: 534, alt: 'Green cardamom pods in a bowl', name: 'Cardamom' },
     { src: Maize, w: 1440, h: 1015, alt: 'Corn cobs and maize kernels', name: 'Maize' },
     { src: BioDeg, w: 960, h: 867, alt: 'Biodegradable plates, cups and cutlery', name: 'Biodegradable Products' },
