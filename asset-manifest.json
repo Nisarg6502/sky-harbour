@@ -1,8 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.38a417de.css",
-    "main.js": "/static/js/main.b3a85766.js",
+    "main.css": "/static/css/main.31357934.css",
+    "main.js": "/static/js/main.7ff5584c.js",
     "static/js/787.8cb0ef9f.chunk.js": "/static/js/787.8cb0ef9f.chunk.js",
+    "static/media/dpiit-certificate.jpg": "/static/media/dpiit-certificate.d55cac35c421f0f06f33.jpg",
+    "static/media/startup-karnataka-certificate.jpg": "/static/media/startup-karnataka-certificate.65833ca056e7fccde61c.jpg",
     "static/media/biodeg.jpg": "/static/media/biodeg.9e047e9e1edbf9606a78.jpg",
     "static/media/moringa2.jpeg": "/static/media/moringa2.86a806baf399eb03c495.jpeg",
     "static/media/lakadong-dried.jpg": "/static/media/lakadong-dried.2b79fc558bb0f155b76d.jpg",
@@ -29,6 +31,7 @@
     "static/media/moringa3.jpeg": "/static/media/moringa3.15d2dab749a0984bb16b.jpeg",
     "static/media/areca.jpg": "/static/media/areca.59bbdd8bd1a8fab1a9dd.jpg",
     "static/media/cardamom1.jpg": "/static/media/cardamom1.bf615078abb7702594c2.jpg",
+    "static/media/startup-karnataka-logo.png": "/static/media/startup-karnataka-logo.7ca1cb801356751906d1.png",
     "static/media/kraftpaper.jpg": "/static/media/kraftpaper.cf9cc5ffadc3647895a8.jpg",
     "static/media/biocup.jpg": "/static/media/biocup.a259898eec297bfbb12c.jpg",
     "static/media/foxnut.jpg": "/static/media/foxnut.883a11331fce72b81fea.jpg",
@@ -42,13 +45,14 @@
     "static/media/apeda-logo.png": "/static/media/apeda-logo.13fe072a2ca6ecef5391.png",
     "static/media/cardamom2.jpg": "/static/media/cardamom2.0341ea223473947dcf81.jpg",
     "static/media/fssai.png": "/static/media/fssai.a2efd38e43cf5b28996f.png",
+    "static/media/dpiit-startup-india-logo.png": "/static/media/dpiit-startup-india-logo.0ba13c7379de72c1b2c8.png",
     "index.html": "/index.html",
-    "main.38a417de.css.map": "/static/css/main.38a417de.css.map",
-    "main.b3a85766.js.map": "/static/js/main.b3a85766.js.map",
+    "main.31357934.css.map": "/static/css/main.31357934.css.map",
+    "main.7ff5584c.js.map": "/static/js/main.7ff5584c.js.map",
     "787.8cb0ef9f.chunk.js.map": "/static/js/787.8cb0ef9f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.38a417de.css",
-    "static/js/main.b3a85766.js"
+    "static/css/main.31357934.css",
+    "static/js/main.7ff5584c.js"
   ]
 }
