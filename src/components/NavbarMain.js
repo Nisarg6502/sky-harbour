@@ -4,7 +4,7 @@ import { WhatsappIcon } from './ui/SocialIcons';
 import { Wordmark } from '../brand/Logo';
 import { easeOut, easeInOut } from './ui/Reveal';
 
-export const WHATSAPP_URL = 'https://wa.me/+918530489863';
+export const WHATSAPP_URL = 'https://wa.me/+917899933077';
 
 const links = [
     { label: 'Home', href: '#top' },

@@ -37,8 +37,6 @@ export default function Contact() {
                                 <Phone size={18} className="mt-1 shrink-0 text-ink/60" />
                                 <span className="text-lg">
                                     <a href="tel:+917899933077" className="whitespace-nowrap hover:underline">+91 7899933077</a>
-                                    {' / '}
-                                    <a href="tel:+918530489863" className="whitespace-nowrap hover:underline">+91 85304 89863</a>
                                 </span>
                             </li>
                             <li className="flex gap-4 py-4">

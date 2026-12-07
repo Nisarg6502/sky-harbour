@@ -5,7 +5,7 @@ import { WhatsappIcon } from './ui/SocialIcons';
 export default function Whatsapp() {
     return (
         <motion.a
-            href="https://wa.me/+918530489863"
+            href="https://wa.me/+917899933077"
             target="_blank"
             rel="noreferrer"
             aria-label="Chat with us on WhatsApp"
