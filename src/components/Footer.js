@@ -115,8 +115,6 @@ function Footer() {
                         </li>
                         <li>
                             <a href="tel:+917899933077" className={`whitespace-nowrap ${linkClass}`}>+91 7899933077</a>
-                            <span className="text-paper/30"> / </span>
-                            <a href="tel:+918530489863" className={`whitespace-nowrap ${linkClass}`}>+91 85304 89863</a>
                         </li>
                         <li className="text-paper/60">
                             No.1-1165/1, Aiwan-E-Shahi, GB court, Gulbarga pincode - 585102
