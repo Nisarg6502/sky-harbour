@@ -16,6 +16,7 @@ export default function ImageDuo({
     alt,
     className = 'relative',
     blend = false,
+    dots = true,
     intervalMs = 5000,
 }) {
     const images = (imagesProp || [image1, image2]).filter((src, i, all) => src && all.indexOf(src) === i);
@@ -95,7 +96,7 @@ export default function ImageDuo({
                 ))}
             </div>
 
-            {multiple && (
+            {dots && multiple && (
                 <div className="absolute bottom-3 left-3 z-30 flex gap-1.5" aria-hidden="true">
                     {images.slice(0, hoverMode ? 2 : images.length).map((src, i) => (
                         <span
